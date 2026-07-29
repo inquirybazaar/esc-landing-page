@@ -48,14 +48,14 @@ export default function CertificateSlider() {
           {images.map((src, index) => (
             <SwiperSlide key={index}>
               
-              <div className="bg-white rounded-xl shadow-md h-[260px] md:h-[320px] flex items-center justify-center overflow-hidden group">
+              <div className="bg-white rounded-xl shadow-md h-[600px] md:h-[620px] flex items-center justify-center overflow-hidden group">
                 
                 <Image
                   src={src}
                   alt={`Certificate ${index + 1}`}
                   width={400}
                   height={300}
-                  className="object-contain w-full h-full p-4 transition-transform duration-300 group-hover:scale-105"
+                  className="object-cover w-full h-full md:p-2  transition-transform duration-300 group-hover:scale-105"
                 />
               
               </div>
