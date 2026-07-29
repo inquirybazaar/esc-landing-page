@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  output: 'export', // enables static export
+  images: {
+    unoptimized: true, // required if using next/image
+  },
 };
 
 export default nextConfig;
