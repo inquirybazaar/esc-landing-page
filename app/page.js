@@ -10,6 +10,7 @@ import Footer from "@/components/Footer";
 import Popup from "@/components/Popup"
 import Form from "@/components/Form"
 import Whatsapp from "@/components/Whatsapp"
+import AdvertisingMarquee from "@/components/AdvertisingMarquee";
 
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
 <>
 <Whatsapp></Whatsapp>
 <Popup></Popup>
+<AdvertisingMarquee/>
 <Navbar/>
 <Hero/>
 <Product/>

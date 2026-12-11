@@ -10,7 +10,7 @@ const Navbar = () => {
   return (
     <>
       {/* Navbar */}
-      <section className="w-full flex items-center justify-between px-3 md:px-6 py-2 bg-white shadow-sm sticky top-0 z-50">
+      <section className="w-full flex items-center justify-between px-3 md:px-6 py-2 bg-white shadow-sm sticky top-8 z-50">
         
         {/* Logo */}
         <div className="flex items-center">
